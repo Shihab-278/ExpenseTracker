@@ -1,0 +1,36 @@
+<variant
+    name="release"
+    package="com.example.expense_tracker"
+    minSdkVersion="21"
+    targetSdkVersion="35"
+    shrinking="true"
+    mergedManifest="/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/intermediates/merged_manifest/release/AndroidManifest.xml"
+    proguardFiles="/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.1.0:/home/pc-2/Documents/project/Shihab/text/flutter/packages/flutter_tools/gradle/flutter_proguard_rules.pro:proguard-rules.pro"
+    partialResultsDir="/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/intermediates/lint_vital_partial_results/release/out"
+    desugaredMethodsFiles="/home/pc-2/.gradle/caches/transforms-3/922f7fa658e8c6bd45dbddcedbc8388c/transformed/D8BackportedDesugaredMethods.txt">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src/main/AndroidManifest.xml"
+        javaDirectories="src/main/java:src/release/java:src/main/kotlin:src/release/kotlin"
+        resDirectories="src/main/res:src/release/res"
+        assetsDirectories="src/main/assets:src/release/assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <manifestPlaceholders>
+    <placeholder
+        name="applicationName"
+        value="android.app.Application" />
+  </manifestPlaceholders>
+  <mainArtifact
+      classOutputs="/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/intermediates/javac/release/classes:/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/tmp/kotlin-classes/release:/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/kotlinToolingMetadata:/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/intermediates/compile_and_runtime_not_namespaced_r_class_jar/release/R.jar"
+      applicationId="com.example.expense_tracker"
+      generatedSourceFolders="/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/generated/ap_generated_sources/release/out"
+      generatedResourceFolders="/home/pc-2/Pictures/shihab_Files/Flutter/expense_tracker/build/app/generated/res/resValues/release"
+      desugaredMethodsFiles="/home/pc-2/.gradle/caches/transforms-3/922f7fa658e8c6bd45dbddcedbc8388c/transformed/D8BackportedDesugaredMethods.txt">
+  </mainArtifact>
+</variant>
